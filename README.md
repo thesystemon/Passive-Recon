@@ -222,10 +222,6 @@ waybackurls < live.txt > urls.txt
 
 ---
 
-Alright — here’s a **full ready-to-use Bug Bounty Recon Checklist** with both **standard** and **advanced** recon steps.
-It’s built so you can **follow step-by-step**, execute commands directly, and take notes in a structured way to avoid missing any potential leads for big vulnerabilities.
-
----
 
 ## 🛡 **Bug Bounty Recon Checklist**
 
